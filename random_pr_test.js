@@ -9,3 +9,4 @@ function generateRandomPRTitle() {
 }
 
 console.log('Sample PR title:', generateRandomPRTitle());
+console.log('mohit is a good boy');
